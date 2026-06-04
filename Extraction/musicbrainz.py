@@ -1,9 +1,11 @@
 import musicbrainzngs as mb
 import logging
+from dotenv import load_dotenv
+import os
 
 log = logging.getLogger(__name__)
 #TODO add Docstrings
-user_agent = mb.set_useragent("thorwaja", "1.0", "thorwarth.jacob@gmail.com")
+user_agent = mb.set_useragent("thorwaja", "1.0", os.getenv("USER_AGENT"))
 user_agent
 
 def getMBID(track_name = None, artist_name = None, album_name = None) -> str: #kwargs verwenden?

@@ -1,3 +1,4 @@
+from dotenv import load_dotenv
 import aiohttp
 import asyncio
 import requests
@@ -13,7 +14,7 @@ import logging
 
 log = logging.getLogger(__name__)
 
-API_KEY = "20c6005a33e511023b20ecf8042af2bb"
+API_KEY = os.getenv("LASTFM_API_KEY")
 BASE_URL = "https://ws.audioscrobbler.com/2.0/"
 HEADERS = {"user-agent": "thorwaja"}
 

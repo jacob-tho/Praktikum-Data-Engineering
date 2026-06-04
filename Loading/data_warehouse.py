@@ -2,12 +2,14 @@ from utils.db_helpers import artistDB, albumDB, trackDB, factDB
 from utils.oracleDB_connector import DataBaseConnection
 from sqlalchemy import create_engine
 import pdb
+from dotenv import load_dotenv
+import os
 
 import logging
 
-USERNAME = "deprk001"#"dp1676730"
-PASSWORD = "tePEEJnB"#"TufKwZQd"
-HOST = "137.250.169.77"
+USERNAME = os.getenv("USERNAME_DB")
+PASSWORD = os.getenv("PW_DB")
+HOST = os.getenv("HOST_DB")
 PORT = 1521
 SID = "Free"
 
